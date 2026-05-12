@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+._*
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arduino and C/C++ build outputs
+build/
+dist/
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.d
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
